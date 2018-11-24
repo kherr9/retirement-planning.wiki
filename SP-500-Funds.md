@@ -29,7 +29,7 @@
   - Offers high potential for investment growth; share value rises and falls more sharply than that of funds holding bonds.
   - More appropriate for long-term goals where your money’s growth is essential.
 
- todo: VOOG, VOOV, IUSV, 
+ todo: VOOG, VOOV, IUSV
 
  todo
 
