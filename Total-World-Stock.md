@@ -24,3 +24,8 @@
 |VT|0.10%|6.39%|9.79%|
 
 - as of 11/24/2018
+
+
+## Reference ##
+
+- [Top 3 ETFs Tracking the MSCI World Index](https://www.investopedia.com/articles/etfs-mutual-funds/071516/top-3-etfs-tracking-msci-world-index-urth-vt.asp)
