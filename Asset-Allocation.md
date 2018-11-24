@@ -1,5 +1,3 @@
-> Asset allocation is the rigorous implementation of an investment strategy that attempts to balance risk versus reward by adjusting the percentage of each asset in an investment portfolio according to the investor's risk tolerance, goals and investment time frame.
-
 # Old Rule of Thumb #
 
 > Simple rule to calculate equity to bond ratio for your portfolio based on your age.
