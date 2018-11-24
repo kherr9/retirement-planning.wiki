@@ -2,10 +2,10 @@
 
 `125 - Age = X`
 
-| Type | Ratio |
-| --- | ---:|
-| Bond | 10%|
-| Equity | 90%|
+|Type|Ratio|
+|---|---:|
+|Bond|10%|
+|Equity|90%|
 
 | Tables        | Are           | Cool  |
 | ------------- |:-------------:| -----:|
