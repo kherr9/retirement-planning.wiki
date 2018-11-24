@@ -21,10 +21,22 @@
   - Low cost and tax efficient
   - Use as a complement to a portfolio's core holdings
 
+[Vanguard S&P 500 ETF (VOO)](https://investor.vanguard.com/etf/profile/VOO)
+
+- The Fund seeks to track the performance of a benchmark index that measures the investment return of large-capitalization stocks.
+  - Invests in stocks in the S&P 500 Index, representing 500 of the largest U.S. companies.
+  - Goal is to closely track the index’s return, which is considered a gauge of overall U.S. stock returns.
+  - Offers high potential for investment growth; share value rises and falls more sharply than that of funds holding bonds.
+  - More appropriate for long-term goals where your money’s growth is essential.
+
+ todo: VOOG, VOOV, IUSV, 
+
+ todo
+
 |Symbol|Expense Ratio|5y|10y|
 |---|---:|---:|---:|
 |IVV|0.04%|13.89%|11.91%|
 |IVW|0.18%|16.35%|13.84%|
 |IVE|0.18%|10.70%|9.46%|
-
+|VOO|0.04%|11.27%|-|
 - as of 11/24/2018
