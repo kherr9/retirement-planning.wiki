@@ -6,18 +6,16 @@
 
 Pick 1 broad equity fund and 1 broad bond fund.
 
-- Use Total US Market Index if you only want domestic exposure
-  - S&P Total Market Index
-- Use Total World Market Index if you want domestic and internaltion exposure.
-  - Total World Stock
+### Pro ###
 
-- Pro
-  - Can balance between Equity/Bond
-  - Easy diversification
-- Con
-  - Unable to balance between Large/Medium/Small caps
-  - Unable to balance between Value/Growth
-  - Unable to balance between Domestic/International
+- Can balance between Equity/Bond
+- Easy diversification
+
+### Con ###
+
+- Unable to balance between Large/Medium/Small caps
+- Unable to balance between Value/Growth
+- Unable to balance between Domestic/International
 
 ### Domestic Only ###
 
