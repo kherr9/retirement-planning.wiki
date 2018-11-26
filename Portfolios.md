@@ -17,14 +17,16 @@ Pick 1 broad equity fund and 1 broad bond fund.
 - Unable to balance between Value/Growth
 - Unable to balance between Domestic/International
 
-### Domestic Only ###
+### Examples ###
+
+#### Domestic Only ####
 
 |Type|Allocation|
 |---|---:|
 |iShares Core S&P Total U.S. Stock Market ETF (ITOT)|90%|
 |iShares Core U.S. Aggregate Bond ETF (AGG)|10%|
 
-### Domestic/International ###
+#### Domestic/International ####
 
 |Type|Allocation|
 |---|---:|
