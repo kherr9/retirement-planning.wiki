@@ -21,6 +21,13 @@
   - Low cost and tax efficient
   - Use as a complement to a portfolio's core holdings
 
+[iShares Core S&P U.S. Value ETF (IUSV)](https://www.ishares.com/us/products/239715/ishares-core-sp-us-value-etf)
+
+- The iShares Core S&P U.S. Value ETF seeks to track the investment results of an index composed of large- and mid-capitalization U.S. equities that exhibit value characteristics
+  - Low cost exposure to a broad range of U.S. value stocks, which are thought to be undervalued by the market relative to comparable companies
+  - Style (growth or value) can be a key driver of returns, as one style can outperform the other (or the broader stock market) for prolonged periods of time
+  - Use at the core of your portfolio to seek long-term growth
+
 [Vanguard S&P 500 ETF (VOO)](https://investor.vanguard.com/etf/profile/VOO)
 
 - The Fund seeks to track the performance of a benchmark index that measures the investment return of large-capitalization stocks.
@@ -38,5 +45,6 @@
 |IVV|0.04%|13.89%|11.91%|
 |IVW|0.18%|16.35%|13.84%|
 |IVE|0.18%|10.70%|9.46%|
+|IUSV|0.04%|10.84%|9.76%|
 |VOO|0.04%|11.27%|-|
 - as of 11/24/2018
