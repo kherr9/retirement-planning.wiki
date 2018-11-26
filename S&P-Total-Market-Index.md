@@ -5,8 +5,8 @@
 [iShares Core S&P Total U.S. Stock Market ETF (ITOT)](https://www.ishares.com/us/products/239724/ishares-core-sp-total-us-stock-market-etf)
 
 - The iShares Core S&P Total U.S. Stock Market ETF seeks to track the investment results of a broad-based index composed of U.S. equities.
-  - Low-cost and convenient access to the total1 U.S. stock market in a single fund
-  - Exposure to the total1 U.S. stock market, ranging from some of the smallest to largest companies
+  - Low-cost and convenient access to the total U.S. stock market in a single fund
+  - Exposure to the total U.S. stock market, ranging from some of the smallest to largest companies
   - Use at the core of your portfolio to seek long-term growth
 
 |Symbol|Expense Ratio|5y|10y|
