@@ -1,6 +1,6 @@
-# S&P 500 Funds
+# S&P Total Market Index
 
-> List of funds that track the S&P 500 index
+> List of funds that track the S&P Total Market Index (TMI) or S&P Composite 1500
 
 [iShares Core S&P Total U.S. Stock Market ETF (ITOT)](https://www.ishares.com/us/products/239724/ishares-core-sp-total-us-stock-market-etf)
 
