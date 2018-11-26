@@ -12,7 +12,7 @@ Pick 1 broad equity fund and 1 broad bond fund.
   - Total World Stock
 
 - Pro
-  - Only need to balance ratio of 2 funds
+  - Can balance between Equity/Bond
   - Easy diversification
 - Con
   - Unable to balance between Large/Medium/Small caps
