@@ -1,5 +1,7 @@
 # S&P 500 Funds
 
+> List of funds that track the S&P 500 index
+
 [iShares Core S&P 500 ETF (IVV)](https://www.ishares.com/us/products/239726/ishares-core-sp-500-etf)
 
 - The iShares Core S&P 500 ETF seeks to track the investment results of an index composed of large-capitalization U.S. equities.
