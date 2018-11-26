@@ -2,7 +2,7 @@
 
 > List of sample portfolios
 
-## Simple: 2 Funds ##
+## 1 Equity, 1 Bond ##
 
 Pick 1 broad equity fund and 1 broad bond fund.
 
