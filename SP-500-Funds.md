@@ -38,10 +38,6 @@
   - Offers high potential for investment growth; share value rises and falls more sharply than that of funds holding bonds.
   - More appropriate for long-term goals where your money’s growth is essential.
 
- todo: VOOG, VOOV, IUSV
-
- todo
-
 |Symbol|Expense Ratio|5y|10y|
 |---|---:|---:|---:|
 |IVV|0.04%|13.89%|11.91%|
