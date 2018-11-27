@@ -72,12 +72,12 @@ Pick 1 broad domestic equity fund, 1 broad international equity fund and 1 bond 
 
 |Basket|Allocation|Funds|
 |---|---:|---|
-|U.S. Total Stock Market|25%|VTI,SCHB,ITOT|
-|U.S. Value Stocks - Large Cap|25%|VTV,SCHV,SPYV|
-|U.S. Value Stocks - Mid Cap|8%|VOE,IWS,IJJ|
-|U.S. Value Stocks - Small Cap|7%|VBR,IWN,SLYV|
-|International Developed Market Stocks|25%|VEA,SCHF,IEFA|
-|International Emerging Market Stocks|10%|VWO,IEMG,SCHE|
+|U.S. Total Stock Market|34.36%|VTI,SCHB,ITOT|
+|U.S. Value Stocks - Large Cap|9.17%|VTV,SCHV,SPYV|
+|U.S. Value Stocks - Mid Cap|7.46%|VOE,IWS,IJJ|
+|U.S. Value Stocks - Small Cap|6.28%|VBR,IWN,SLYV|
+|International Developed Market Stocks|27.31%|VEA,SCHF,IEFA|
+|International Emerging Market Stocks|15.43%|VWO,IEMG,SCHE|
 
 ### Bonds ###
 
