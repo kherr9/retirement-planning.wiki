@@ -33,7 +33,7 @@ Pick 1 broad equity fund and 1 broad bond fund.
 |iShares MSCI ACWI ETF (ACWI)|90%|
 |iShares Core U.S. Aggregate Bond ETF (AGG)|10%|
 
-## 2 Equity (Domestic/International), 1 Bond ##
+## 2 Equities (Domestic/International), 1 Bond ##
 
 Pick 1 broad domestic equity fund, 1 broad international equity fund and 1 bond fund.
 
