@@ -68,7 +68,7 @@ Pick 1 broad domestic equity fund, 1 broad international equity fund and 1 bond 
 
 ## Betterment ##
 
-### Stocks ###
+### Stocks (90%) ###
 
 |Basket|Allocation|Funds|
 |---|---:|---|
@@ -79,7 +79,7 @@ Pick 1 broad domestic equity fund, 1 broad international equity fund and 1 bond 
 |International Developed Market Stocks|27.31%|VEA,SCHF,IEFA|
 |International Emerging Market Stocks|15.43%|VWO,IEMG,SCHE|
 
-### Bonds ###
+### Bonds (10%) ###
 
 |Basket|Allocation|Funds|
 |---|---:|---|
