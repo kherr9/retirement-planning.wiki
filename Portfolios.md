@@ -55,7 +55,7 @@ Pick 1 broad domestic equity fund, 1 broad international equity fund and 1 bond 
 |Type|Allocation|
 |---|---:|
 |iShares Core S&P Total U.S. Stock Market ETF (ITOT)|80%|
-|?|10%|
+|iShares Core MSCI Emerging Markets ETF (IEMG)|10%|
 |iShares Core U.S. Aggregate Bond ETF (AGG)|10%|
 
 #### S&P 500 ####
@@ -63,5 +63,27 @@ Pick 1 broad domestic equity fund, 1 broad international equity fund and 1 bond 
 |Type|Allocation|
 |---|---:|
 |iShares Core S&P 500 ETF (IVV)|80%|
-|?|10%|
+|iShares Core MSCI Emerging Markets ETF (IEMG)|10%|
 |iShares Core U.S. Aggregate Bond ETF (AGG)|10%|
+
+## Betterment ##
+
+### Stocks ###
+
+|Basket|Allocation|Funds|
+|---|---:|---|
+|U.S. Total Stock Market|25%|VTI,SCHB,ITOT|
+|U.S. Value Stocks - Large Cap|25%|VTV,SCHV,SPYV|
+|U.S. Value Stocks - Mid Cap|8%|VOE,IWS,IJJ|
+|U.S. Value Stocks - Small Cap|7%|VBR,IWN,SLYV|
+|International Developed Market Stocks|25%|VEA,SCHF,IEFA|
+|International Emerging Market Stocks|10%|VWO,IEMG,SCHE|
+
+### Bonds ###
+
+|Basket|Allocation|Funds|
+|---|---:|---|
+|U.S. Inflation-Protected Bonds|12.10%|VTIP|
+|U.S. High Quality Bonds|35.37%|AGG,BND|
+|International Developed Market Bonds|35.21%|BNDX|
+|International Emerging Market Bonds|17.32%|EMB,VWOB,PCY|
