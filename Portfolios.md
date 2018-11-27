@@ -71,6 +71,7 @@ Pick 1 broad domestic equity fund, 1 broad international equity fund and 1 bond 
 > My allocation for my 2 retirement accounts with Betterment. IRA accounts is the largest funded account, followed by taxable account.
 
 - Portflio Strategy: Betterment 
+- Overall Risk: Moderate
 
 ### Stocks (90%) ###
 
