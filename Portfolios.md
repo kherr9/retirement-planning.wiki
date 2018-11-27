@@ -93,6 +93,21 @@ Pick 1 broad domestic equity fund, 1 broad international equity fund and 1 bond 
 |International Developed Market Bonds|35.21%|BNDX|
 |International Emerging Market Bonds|17.32%|EMB,VWOB,PCY|
 
+### Combined ###
+
+|Basket|Allocation|Funds|
+|---|---:|---|
+|U.S. Total Stock Market|30.9%|VTI,SCHB,ITOT|
+|U.S. Value Stocks - Large Cap|8.2%|VTV,SCHV,SPYV|
+|U.S. Value Stocks - Mid Cap|6.7%|VOE,IWS,IJJ|
+|U.S. Value Stocks - Small Cap|5.7%|VBR,IWN,SLYV|
+|International Developed Market Stocks|24.6%|VEA,SCHF,IEFA|
+|International Emerging Market Stocks|14.0%|VWO,IEMG,SCHE|
+|U.S. Inflation-Protected Bonds|1.2%|VTIP|
+|U.S. High Quality Bonds|3.5%|AGG,BND|
+|International Developed Market Bonds|3.5%|BNDX|
+|International Emerging Market Bonds|1.7%|EMB,VWOB,PCY|
+
 \* Funds for each basket are: first fund is primary, others are secondary for tax harvesting.
 
-\* as of 11/27/2018 
+\* as of 11/27/2018
