@@ -7,6 +7,8 @@
 - Fairly liquid
 - Low risk
 - 3-6 months of living expenses
+- Auto deposited twice a month from checking account
+  - $250
 
 |Type|Allocation|Expense Ratio|
 |---|---:|---:|
@@ -17,6 +19,7 @@
 > Account for scheduled auto deposits to be auto invested. Account used to fund other retirement accounts since Fidelity does not support auto invest ETF and does not support fractional ETF.
 
 - Auto deposited twice a month from checking account
+  - $250 for IRA
 - Funds are auto invested in mutual funds
   - Fidelity does not support auto investment of ETFs, only mutual funds.
 - Funds to be used to fund other retirement accounts
@@ -25,6 +28,6 @@
 - Rebalance yearly, or through withdrawls.
 
 |Type|Allocation|Expense Ratio|
-|---|---|---|
+|---|---:|---:|
 |[Fidelity® Total Market Index Fund (FSKAX)](https://fundresearch.fidelity.com/mutual-funds/summary/315911693)|67%|0.015%|
 |[Fidelity® Global ex U.S. Index Fund (FSGGX)](https://fundresearch.fidelity.com/mutual-funds/summary/316146315)|33%|0.060%|
