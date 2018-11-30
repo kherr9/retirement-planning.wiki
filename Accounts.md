@@ -21,8 +21,8 @@
   - Fidelity does not support auto investment of ETFs, only mutual funds.
 - Funds to be used to fund other retirement accounts
   - Yearly IRA contributions
-  - Quarterly/Yearly contributions to retirement taxable account
-- Rebalance Yearly
+  - Quarterly/Yearly contributions to taxable retirement account
+- Rebalance yearly, or through withdrawls.
 
 |Type|Allocation|Expense Ratio|
 |---|---|---|
