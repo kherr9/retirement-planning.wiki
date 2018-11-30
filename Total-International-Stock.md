@@ -21,10 +21,16 @@
   - Developed only
   - Normally investing at least 80% of assets in common stocks included in the Morgan Stanley Capital International Europe, Australasia, Far East Index, which represents the performance of foreign stock markets.
 
+[Fidelity ZERO International Index Fund (FZILX)](https://fundresearch.fidelity.com/mutual-funds/composition/31635T609)
+
+- The fund seeks to provide investment results that correspond to the total return of foreign developed and emerging stock markets.
+  - Normally investing at least 80% of assets in securities included in the Fidelity Global ex U.S. Index and in depository receipts representing securities included in the index. The Fidelity Global ex U.S. Index is a float-adjusted market capitalization-weighted index designed to reflect the performance of non-U.S. large- and mid-cap stocks. Using statistical sampling techniques based on such factors as capitalization, industry exposures, dividend yield, price/earnings (P/E) ratio, price/book (P/B) ratio, earnings growth, country weightings, and the effect of foreign taxes to attempt to replicate the returns of the Fidelity Global ex U.S. Index. Lending securities to earn income for the fund.
+
 |Symbol|Expense Ratio|5y|10y|Current Price|
 |---|---:|---:|---:|---:|
-|VXUS|0.110%|1.90%|-|$50.36|
-|IXUS|0.100%|4.53%|-|$56.16|
-|FSPSX|0.045%|2.12%|6.90%|$39.42|
+|VXUS|0.11%|1.90%|-|$50.36|
+|IXUS|0.10%|4.53%|-|$56.16|
+|FSPSX|-|2.12%|6.90%|$39.42|
+|FZILX|0.00%|-|-|$9.28|
 
 - as of 11/30/2018
