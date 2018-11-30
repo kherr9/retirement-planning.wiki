@@ -15,12 +15,6 @@
   - Low cost, comprehensive access to non-U.S. stocks
   - Use at the core of your portfolio to diversify internationally and seek long-term growth
 
-[Fidelity® International Index Fund (FSPSX)](https://fundresearch.fidelity.com/mutual-funds/summary/315911727)
-
-- Seeks to provide investment results that correspond to the total return of foreign stock markets.
-  - Developed only
-  - Normally investing at least 80% of assets in common stocks included in the Morgan Stanley Capital International Europe, Australasia, Far East Index, which represents the performance of foreign stock markets.
-
 [Fidelity ZERO International Index Fund (FZILX)](https://fundresearch.fidelity.com/mutual-funds/composition/31635T609)
 
 - The fund seeks to provide investment results that correspond to the total return of foreign developed and emerging stock markets.
@@ -31,12 +25,21 @@
   - Seeks to provide investment results that correspond to the total return of foreign developed and emerging stock markets.
     - Normally investing at least 80% of assets in securities included in the MSCI ACWI (All Country World Index) ex USA Investable Market Index and in depository receipts representing securities included in the index. The MSCI ACWI (All Country World Index) ex USA Investable Market Index is a market capitalization-weighted index designed to measure the investable equity market performance for global investors of large, mid, and small-cap stocks in developed and emerging markets, excluding the U.S. Using statistical sampling techniques based on such factors as capitalization, industry exposures, dividend yield, price/earnings (P/E) ratio, price/book (P/B) ratio, earnings growth, country weightings, and the effect of foreign taxes to attempt to replicate the returns of the MSCI ACWI (All Country World Index) ex USA Investable Market Index. Lending securities to earn income for the fund.
 
+[Fidelity® International Sustainability Index Fund (FNIDX)](https://fundresearch.fidelity.com/mutual-funds/composition/31635V349)
+
+- Seeks to provide investment results that correspond to the total return of the MSCI ACWI (All Country World Index) ex USA ESG Index.
+  - Normally investing at least 80% of assets in securities included in the MSCI ACWI ex USA ESG Index and in depository receipts representing securities included in the index. The MSCI ACWI ex USA ESG Index is a capitalization-weighted index that provides exposure to companies with high environmental, social, and governance (ESG) performance relative to their sector peers, as rated by MSCI ESG Research. The MSCI ACWI ex USA ESG Index consists of large- and mid-cap companies across developed and emerging markets, excluding the United States. Using statistical sampling techniques based on such factors as capitalization, industry exposures, dividend yield, price/earnings (P/E) ratio, price/book (P/B) ratio, earnings growth, country weightings, and the effect of foreign taxes to attempt to replicate the returns of the MSCI ACWI ex USA ESG Index. Lending securities to earn income for the fund.
+
 |Symbol|Expense Ratio|5y|10y|Current Price|
 |---|---:|---:|---:|---:|
 |VXUS|0.11%|1.90%|-|$50.36|
 |IXUS|0.10%|4.53%|-|$56.16|
-|FSPSX|-|2.12%|6.90%|$39.42|
 |FZILX|0.00%|-|-|$9.28|
 |FTIHX|-|-|-|$11.30|
+|FNIDX|0.20%|-|-|$10.10|
 
 - as of 11/30/2018
+
+## Links
+
+[Fidelity International Stock Index Funds](https://fundresearch.fidelity.com/mutual-funds/category-performance-annual-total-returns/INTIDX)
