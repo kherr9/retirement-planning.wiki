@@ -14,7 +14,7 @@
 
 ## Retirement - Regular Contributions
 
-> Account for auto deposits and auto investments.
+> Account for scheduled auto deposits to be auto invested. Account used to fund other retirement accounts since Fidelity does not support auto invest ETF and does not support fractional ETF.
 
 - Auto deposited twice a month from checking account
 - Funds are auto invested in mutual funds
