@@ -19,7 +19,7 @@
 > Account for scheduled auto deposits to be auto invested. Account used to fund other retirement accounts since Fidelity does not support auto invest ETF and does not support fractional ETF.
 
 - Auto deposited twice a month from checking account
-  - $250 for IRA
+  - $250 towards IRA
 - Funds are auto invested in mutual funds
   - Fidelity does not support auto investment of ETFs, only mutual funds.
 - Funds to be used to fund other retirement accounts
