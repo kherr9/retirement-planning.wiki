@@ -8,8 +8,23 @@
 - Low risk
 - 3-6 months of living expenses
 
-### Allocation
+|Type|Allocation|Expense Ratio|
+|---|---:|---:|
+|[Fidelity® Government Cash Reserves (FDRXX)](https://fundresearch.fidelity.com/mutual-funds/summary/316067107)|100%|0.37%|
+
+## Retirement - Regular Contributions
+
+> Account for auto deposits and auto investments.
+
+- Auto deposited twice a month from checking account
+- Funds are auto invested in mutual funds
+  - Fidelity does not support auto investment of ETFs, only mutual funds.
+- Funds to be used to fund other retirement accounts
+  - Yearly IRA contributions
+  - Quarterly/Yearly contributions to retirement taxable account
+- Rebalance Yearly
 
 |Type|Allocation|Expense Ratio|
 |---|---|---|
-|[Fidelity® Government Cash Reserves (FDRXX)](https://fundresearch.fidelity.com/mutual-funds/summary/316067107)|100%|0.37%|
+|[Fidelity® Total Market Index Fund (FSKAX)](https://fundresearch.fidelity.com/mutual-funds/summary/315911693)|67%|0.015%|
+|[Fidelity® Global ex U.S. Index Fund (FSGGX)](https://fundresearch.fidelity.com/mutual-funds/summary/316146315)|33%|0.060%|
