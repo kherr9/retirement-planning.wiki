@@ -17,9 +17,25 @@
   - Exposure to the total U.S. stock market, ranging from some of the smallest to largest companies
   - Use at the core of your portfolio to seek long-term growth
 
+[Fidelity ZERO Total Market Index Fund (FZROX)](https://fundresearch.fidelity.com/mutual-funds/summary/31635T708)
+
+- The fund seeks to provide investment results that correspond to the total return of a broad range of U.S. stocks.
+  - Normally investing at least 80% of its assets in common stocks included in the Fidelity U.S. Total Investable Market Index℠, which is a float-adjusted market capitalization-weighted index designed to reflect the performance of the U.S. equity market, including large-, mid- and small-capitalization stocks.
+  - Using statistical sampling techniques based on such factors as capitalization, industry exposures, dividend yield, price/earnings (P/E) ratio, price/book (P/B) ratio, and earnings growth to attempt to replicate the returns of the Fidelity U.S. Total Investable Market Index℠ using a smaller number of securities.
+  - Lending securities to earn income for the fund.
+
+[Fidelity® Total Market Index Fund (FSKAX)](https://fundresearch.fidelity.com/mutual-funds/summary/315911693)
+
+- The fund seeks to provide investment results that correspond to the total return of a broad range of United States stocks.
+  - Normally investing at least 80% of assets in common stocks included in the Dow Jones U.S. Total Stock Market Index℠, which represents the performance of a broad range of U.S. stocks.
+  - Using statistical sampling techniques based on such factors as capitalization, industry exposures, dividend yield, price/earnings (P/E) ratio, price/book (P/B) ratio, and earnings growth to attempt to replicate the returns of the Dow Jones U.S. Total Stock Market Index℠ using a smaller number of securities.
+  - Lending securities to earn income for the fund.
+
 |Symbol|Expense Ratio|5y|10y|
 |---|---:|---:|---:|
 |VTI|0.04%|10.76%|13.39%|
 |ITOT|0.03%|13.68%|11.92%|
+|FZROX|0.00%|-|-|
+|FSKAX|0.015%|10.78%|13.34%|
 
-- as of 11/24/2018
+- as of 11/29/2018
