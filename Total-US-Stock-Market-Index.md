@@ -31,15 +31,16 @@
   - Using statistical sampling techniques based on such factors as capitalization, industry exposures, dividend yield, price/earnings (P/E) ratio, price/book (P/B) ratio, and earnings growth to attempt to replicate the returns of the Dow Jones U.S. Total Stock Market Index℠ using a smaller number of securities.
   - Lending securities to earn income for the fund.
 
-|Symbol|Expense Ratio|5y|10y|
-|---|---:|---:|---:|
-|VTI|0.040%|10.76%|13.39%|
-|ITOT|0.030%|13.68%|11.92%|
-|FZROX|0.000%|-|-|
-|FSKAX|0.015%|10.78%|13.34%|
+|Symbol|Expense Ratio|5y|10y|Current Price|
+|---|---:|---:|---:|---:|
+|VTI|0.040%|10.76%|13.39%|$140.34|
+|ITOT|0.030%|13.68%|11.92%|$62.48|
+|FZROX|0.000%|-|-|$9.69|
+|FSKAX|0.015%|10.78%|13.34%|$78.97|
 
 - as of 11/29/2018
 
 ## Link
 
 - [The Best Fidelity Mutual Funds](https://www.benzinga.com/investing/best-fidelity-mutual-funds/)
+- [Fidelity Total Market Index Fund (FSTVX) Review](https://www.wallstreetphysician.com/fidelity-total-market-index-fund-fstvx-review/)
