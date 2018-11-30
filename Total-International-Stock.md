@@ -30,6 +30,11 @@
 - Seeks to provide investment results that correspond to the total return of the MSCI ACWI (All Country World Index) ex USA ESG Index.
   - Normally investing at least 80% of assets in securities included in the MSCI ACWI ex USA ESG Index and in depository receipts representing securities included in the index. The MSCI ACWI ex USA ESG Index is a capitalization-weighted index that provides exposure to companies with high environmental, social, and governance (ESG) performance relative to their sector peers, as rated by MSCI ESG Research. The MSCI ACWI ex USA ESG Index consists of large- and mid-cap companies across developed and emerging markets, excluding the United States. Using statistical sampling techniques based on such factors as capitalization, industry exposures, dividend yield, price/earnings (P/E) ratio, price/book (P/B) ratio, earnings growth, country weightings, and the effect of foreign taxes to attempt to replicate the returns of the MSCI ACWI ex USA ESG Index. Lending securities to earn income for the fund.
 
+[Fidelity® Global ex U.S. Index Fund (FSGGX)](https://fundresearch.fidelity.com/mutual-funds/composition/316146315)
+
+- The fund seeks to provide investment results that correspond to the total return of foreign developed and emerging stock markets.
+  - Normally investing at least 80% of assets in securities included in the MSCI ACWI (All Country World Index) ex USA Index and in depository receipts representing securities included in the index. Using statistical sampling techniques based on such factors as capitalization, industry exposures, dividend yield, price/earnings ratio, price/book ratio, earnings growth, country weightings, and the effect of foreign taxes to attempt to replicate the returns of the MSCI ACWI ex USA Index. Lending securities to earn income for the fund.
+
 |Symbol|Expense Ratio|5y|10y|Current Price|
 |---|---:|---:|---:|---:|
 |VXUS|0.11%|1.90%|-|$50.36|
@@ -37,6 +42,7 @@
 |FZILX|0.00%|-|-|$9.28|
 |FTIHX|-|-|-|$11.30|
 |FNIDX|0.20%|-|-|$10.10|
+|FSGGX|0.06%|1.67%|-|$12.26|
 
 - as of 11/30/2018
 
