@@ -20,10 +20,10 @@
 - The fund seeks to provide investment results that correspond to the total return of foreign developed and emerging stock markets.
   - Normally investing at least 80% of assets in securities included in the Fidelity Global ex U.S. Index and in depository receipts representing securities included in the index. The Fidelity Global ex U.S. Index is a float-adjusted market capitalization-weighted index designed to reflect the performance of non-U.S. large- and mid-cap stocks. Using statistical sampling techniques based on such factors as capitalization, industry exposures, dividend yield, price/earnings (P/E) ratio, price/book (P/B) ratio, earnings growth, country weightings, and the effect of foreign taxes to attempt to replicate the returns of the Fidelity Global ex U.S. Index. Lending securities to earn income for the fund.
 
-  [Fidelity® Total International Index Fund (FTIHX)](https://fundresearch.fidelity.com/mutual-funds/summary/31635V638)
+[Fidelity® Total International Index Fund (FTIHX)](https://fundresearch.fidelity.com/mutual-funds/summary/31635V638)
 
-  - Seeks to provide investment results that correspond to the total return of foreign developed and emerging stock markets.
-    - Normally investing at least 80% of assets in securities included in the MSCI ACWI (All Country World Index) ex USA Investable Market Index and in depository receipts representing securities included in the index. The MSCI ACWI (All Country World Index) ex USA Investable Market Index is a market capitalization-weighted index designed to measure the investable equity market performance for global investors of large, mid, and small-cap stocks in developed and emerging markets, excluding the U.S. Using statistical sampling techniques based on such factors as capitalization, industry exposures, dividend yield, price/earnings (P/E) ratio, price/book (P/B) ratio, earnings growth, country weightings, and the effect of foreign taxes to attempt to replicate the returns of the MSCI ACWI (All Country World Index) ex USA Investable Market Index. Lending securities to earn income for the fund.
+- Seeks to provide investment results that correspond to the total return of foreign developed and emerging stock markets.
+  - Normally investing at least 80% of assets in securities included in the MSCI ACWI (All Country World Index) ex USA Investable Market Index and in depository receipts representing securities included in the index. The MSCI ACWI (All Country World Index) ex USA Investable Market Index is a market capitalization-weighted index designed to measure the investable equity market performance for global investors of large, mid, and small-cap stocks in developed and emerging markets, excluding the U.S. Using statistical sampling techniques based on such factors as capitalization, industry exposures, dividend yield, price/earnings (P/E) ratio, price/book (P/B) ratio, earnings growth, country weightings, and the effect of foreign taxes to attempt to replicate the returns of the MSCI ACWI (All Country World Index) ex USA Investable Market Index. Lending securities to earn income for the fund.
 
 [Fidelity® International Sustainability Index Fund (FNIDX)](https://fundresearch.fidelity.com/mutual-funds/composition/31635V349)
 
@@ -40,7 +40,7 @@
 |VXUS|0.11%|1.90%|-|$50.36|
 |IXUS|0.10%|4.53%|-|$56.16|
 |FZILX|0.00%|-|-|$9.28|
-|FTIHX|-|-|-|$11.30|
+|FTIHX|0.06%|-|-|$11.30|
 |FNIDX|0.20%|-|-|$10.10|
 |FSGGX|0.06%|1.67%|-|$12.26|
 
@@ -48,4 +48,5 @@
 
 ## Links
 
-[Fidelity International Stock Index Funds](https://fundresearch.fidelity.com/mutual-funds/category-performance-annual-total-returns/INTIDX)
+- [Fidelity International Stock Index Funds](https://fundresearch.fidelity.com/mutual-funds/category-performance-annual-total-returns/INTIDX)
+- [Tax-Efficient Saver Portfolios for Fidelity Investors](https://www.morningstar.com/articles/714432/taxefficient-saver-portfolios-for-fidelity-investo.html)
