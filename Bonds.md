@@ -37,11 +37,19 @@
   - Targeted access to a specific segment of the U.S. Treasury market
   - Use to customize your exposure to Treasuries
 
+[iShares Core International Aggregate Bond ETF (IAGG)](https://www.ishares.com/us/products/279626/ishares-international-aggregate-bond-etf)
+
+- The iShares Core International Aggregate Bond ETF seeks to track the investment results of an index composed of global non-U.S. dollar denominated investment-grade bonds that mitigates exposure to fluctuations between the value of the component currencies and the U.S. dollar.
+  - Provides low cost, convenient access to international bonds in a single fund
+  - Diversifies fixed income holdings by adding broad international exposure to investment grade bonds
+  - Seeks to mitigate exposure to fluctuations between the value of the component currencies and the U.S. dollar
+
 |Symbol|Expense Ratio|5y|10y|
 |---|---:|---:|---:|
 |STIP|0.06%|0.55%|-|
 |AGG|0.06%|2.12%|3.66%|
 |IGOV|0.35%|-0.27%|-|
 |MUB|0.07%|3.11%|4.30|
+|IAGG|0.09%|-|-|
 
 - as of 11/25/2018
