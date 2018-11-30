@@ -20,6 +20,7 @@
 
 - Auto deposited twice a month from checking account
   - $250 towards IRA
+    - $250 * 24 (pay periods in year) = $6,000 (2019 IRA limit)
 - Funds are auto invested in mutual funds
   - Fidelity does not support auto investment of ETFs, only mutual funds.
 - Funds to be used to fund other retirement accounts
