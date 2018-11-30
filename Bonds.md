@@ -23,10 +23,25 @@
   - Access to the broad international Treasury market
   - Use to diversify a bond portfolio internationally and seek income
 
+[iShares National Muni Bond ETF (MUB)](https://www.ishares.com/us/products/239766/ishares-national-amtfree-muni-bond-etf)
+
+- The iShares National Muni Bond ETF seeks to track the investment results of an index composed of investment-grade U.S. municipal bonds.
+  - Exposure to a broad range U.S. municipal bonds
+  - Access to 2000+ municipal bonds in a single fund
+  - Use to seek tax-exempt income
+
+[iShares Short Treasury Bond ETF (SHV)](https://www.ishares.com/us/products/239466/ishares-short-treasury-bond-etf)
+
+- The iShares Short Treasury Bond ETF seeks to track the investment results of an index composed of U.S. Treasury bonds with remaining maturities between one month and one year.
+  - Exposure to U.S. Treasury bonds that mature in less than 1 year
+  - Targeted access to a specific segment of the U.S. Treasury market
+  - Use to customize your exposure to Treasuries
+
 |Symbol|Expense Ratio|5y|10y|
 |---|---:|---:|---:|
 |STIP|0.06%|0.55%|-|
 |AGG|0.06%|2.12%|3.66%|
 |IGOV|0.35%|-0.27%|-|
+|MUB|0.07%|3.11%|4.30|
 
 - as of 11/25/2018
