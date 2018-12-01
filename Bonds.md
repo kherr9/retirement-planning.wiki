@@ -44,12 +44,19 @@
   - Diversifies fixed income holdings by adding broad international exposure to investment grade bonds
   - Seeks to mitigate exposure to fluctuations between the value of the component currencies and the U.S. dollar
 
+[Fidelity® U.S. Bond Index Fund (FXNAX)](https://fundresearch.fidelity.com/mutual-funds/summary/316146356)
+
+- Seeks to provide investment results that correspond to the aggregate price and interest performance of the debt securities in the Bloomberg Barclays U.S. Aggregate Bond Index.
+  - Normally investing at least 80% of the fund's assets in bonds included in the Bloomberg Barclays U.S. Aggregate Bond Index. Using statistical sampling techniques based on duration, maturity, interest rate sensitivity, security structure, and credit quality to attempt to replicate the returns of the Index using a smaller number of securities. Engaging in transactions that have a leveraging effect on the fund, including investments in derivatives - such as swaps (interest rate, total return, and credit default) and futures contracts - and forward-settling securities, to adjust the fund's risk exposure. Investing in Fidelity's central funds (specialized investment vehicles used by Fidelity funds to invest in particular security types or investment disciplines).
+  - Similar to AGG
+
 |Symbol|Expense Ratio|5y|10y|
 |---|---:|---:|---:|
-|STIP|0.06%|0.55%|-|
-|AGG|0.06%|2.12%|3.66%|
-|IGOV|0.35%|-0.27%|-|
-|MUB|0.07%|3.11%|4.30|
-|IAGG|0.09%|-|-|
+|STIP|0.060%|0.55%|-|
+|AGG|0.060%|2.12%|3.66%|
+|IGOV|0.350%|-0.27%|-|
+|MUB|0.070%|3.11%|4.30%|
+|IAGG|0.090%|-|-|
+|FXNAX|0.025%|1.99%|+3.63%|
 
 - as of 11/25/2018
