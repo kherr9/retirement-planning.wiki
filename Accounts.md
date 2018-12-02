@@ -9,10 +9,16 @@
 - 3-6 months of living expenses
 - Auto deposited twice a month from checking account
   - $250
+- Stock/Bond ratio
+  - 20% stock
+    - 80% domestic
+    - 20% international
+  - 80% bond
 
 |Type|Allocation|Expense Ratio|
 |---|---:|---:|
-|[Fidelity® Total Market Index Fund (FSKAX)](https://fundresearch.fidelity.com/mutual-funds/summary/315911693)|20%|0.015%|
+|[Fidelity® Total Market Index Fund (FSKAX)](https://fundresearch.fidelity.com/mutual-funds/summary/315911693)|16%|0.015%|
+|[Fidelity® Total International Index Fund (FTIHX)](https://fundresearch.fidelity.com/mutual-funds/summary/31635V638)|4%|0.060%|
 |[Fidelity® U.S. Bond Index Fund (FXNAX)](https://fundresearch.fidelity.com/mutual-funds/summary/316146356)|80%|0.025%|
 |[Fidelity® Government Cash Reserves (FDRXX)](https://fundresearch.fidelity.com/mutual-funds/summary/316067107)|0%|0.37%|
 
@@ -29,6 +35,11 @@
   - Yearly IRA contributions
   - Quarterly/Yearly contributions to taxable retirement account
 - Rebalance yearly, or through withdrawls.
+- Stock/Bond ratio
+  - 90% stock
+    - 80% domestic
+    - 20% international
+  - 10% bond
 
 |Type|Allocation|Expense Ratio|
 |---|---:|---:|
