@@ -33,5 +33,5 @@
 |Type|Allocation|Expense Ratio|
 |---|---:|---:|
 |[Fidelity® Total Market Index Fund (FSKAX)](https://fundresearch.fidelity.com/mutual-funds/summary/315911693)|72%|0.015%|
-|[Fidelity® Global ex U.S. Index Fund (FSGGX)](https://fundresearch.fidelity.com/mutual-funds/summary/316146315)|18%|0.060%|
+|[Fidelity® Total International Index Fund (FTIHX)](https://fundresearch.fidelity.com/mutual-funds/summary/31635V638)|18%|0.060%|
 |[Fidelity® U.S. Bond Index Fund (FXNAX)](https://fundresearch.fidelity.com/mutual-funds/summary/316146356)|10%|0.025%|
