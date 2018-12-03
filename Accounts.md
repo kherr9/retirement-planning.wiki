@@ -46,3 +46,7 @@
 |[Fidelity® Total Market Index Fund (FSKAX)](https://fundresearch.fidelity.com/mutual-funds/summary/315911693)|72%|0.015%|
 |[Fidelity® Total International Index Fund (FTIHX)](https://fundresearch.fidelity.com/mutual-funds/summary/31635V638)|18%|0.060%|
 |[Fidelity® U.S. Bond Index Fund (FXNAX)](https://fundresearch.fidelity.com/mutual-funds/summary/316146356)|10%|0.025%|
+
+## Links
+
+- [Three-fund portfolio](https://www.bogleheads.org/wiki/Three-fund_portfolio)
